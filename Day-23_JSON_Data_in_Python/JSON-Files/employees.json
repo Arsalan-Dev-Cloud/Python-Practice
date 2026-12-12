@@ -1,0 +1,44 @@
+[
+    {
+        "Employee_ID": 101,
+        "Name": "Arsalan",
+        "Department": "IT",
+        "Salary": 46000
+    },
+    {
+        "Employee_ID": 102,
+        "Name": "Rahul",
+        "Department": "HR",
+        "Salary": 38000
+    },
+    {
+        "Employee_ID": 103,
+        "Name": "Adil",
+        "Department": "IT",
+        "Salary": 60000
+    },
+    {
+        "Employee_ID": 104,
+        "Name": "Suraj",
+        "Department": "IT",
+        "Salary": 45000
+    },
+    {
+        "Employee_ID": 105,
+        "Name": "Shoaib",
+        "Department": "HR",
+        "Salary": 60000
+    },
+    {
+        "Employee_ID": 106,
+        "Name": "Noor",
+        "Department": "HR",
+        "Salary": 60000
+    },
+    {
+        "Employee_ID": 107,
+        "Name": "Sadik",
+        "Department": "IT",
+        "Salary": 35000
+    }
+]
