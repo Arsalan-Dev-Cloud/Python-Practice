@@ -65,7 +65,11 @@ try:
             new_emp = {}
             fieldnames = ["Employee_ID", "Name", "Department", "Salary"]
 
-            emp_id = input("Enter Employee ID: ")
+            emp_id = input("Enter Employee ID: ").strip()
+
+            if not emp_id:
+                print("Employee ID Cannot Be Empty!!!")
+                return
 
             for row in data:
                 if row['Employee_ID'] == emp_id:
