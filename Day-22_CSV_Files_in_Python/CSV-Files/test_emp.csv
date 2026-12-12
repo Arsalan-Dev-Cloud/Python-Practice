@@ -1,5 +1,5 @@
 ﻿Employee_ID,Name,Department,Salary
-101,Arsalan,IT,46000
+101,Arsalan,IT,47000
 102,Rahul,HR,35000
 103,Sameer,Finance,40000
 104,Aditya,Marketing,50000
@@ -14,5 +14,3 @@
 113,Aman,IT,58000
 114,Rohit,Finance,62000
 115,Shahid,HR,33000
-116,Adil,IT,60000
-117,Sadik,HR,63000
